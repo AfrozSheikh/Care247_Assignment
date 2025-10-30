@@ -1,5 +1,5 @@
 import type  { Customer } from '../types';
-
+/** API service functions for fetching and searching customer data */
 const API_BASE_URL = 'http://localhost:3001';
 
 export const customerApi = {

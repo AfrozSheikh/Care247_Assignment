@@ -1,4 +1,6 @@
 import React from 'react';
+
+/** Renders complete search form dynamically based on configuration */
 import type { SearchConfig } from '../../types';
 import { FormField } from './FormField';
 import { Button } from '../ui/Button';

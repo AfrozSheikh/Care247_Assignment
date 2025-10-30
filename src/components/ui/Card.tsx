@@ -1,3 +1,6 @@
+
+/** Card container component for displaying content in organized sections */
+
 import React from 'react';
 import { cn } from '../../lib/utils';
 

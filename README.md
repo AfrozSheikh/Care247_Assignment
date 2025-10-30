@@ -1,7 +1,18 @@
 #care247 Customer Search Application  
-> A Configurable React + TypeScript Application for Searching Customer Records  
 
----
+
+About my implementation (personal notes)
+I built this application using a configuration-first approach because I wanted the UI to be data-driven and easily extensible. Practically, I implemented:
+
+A ConfigForm that reads src/config/searchConfig.ts and renders inputs dynamically.
+
+resultsConfig that defines table columns and renderer functions (so adding a new column is config-only).
+
+Helper utilities utils/formatters.ts for getPrimaryPhone, getPrimaryEmail, and formatDate.
+
+Basic pagination using JSON-Server _page and _limit.
+
+Decisions & trade-offs: I used client-side DOB range filtering (instead of custom JSON-Server middleware) to keep the demo deployable quickly. Search uses _like for substring matching — I normalized user input in the frontend to reduce case-sensitivity issues.
 
 ## 📌 Overview
 

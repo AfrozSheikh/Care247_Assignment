@@ -1,3 +1,4 @@
+/** Displays search results with loading, error, and empty states handling */
 import React from 'react';
 import type{ Customer } from '../../types';
 import { CustomerCard } from './CustomerCard';

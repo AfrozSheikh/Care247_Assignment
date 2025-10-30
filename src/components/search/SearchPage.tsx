@@ -1,3 +1,5 @@
+/** Main search page component that coordinates form and results display */
+
 import React, { useState } from 'react';
 import { useCustomers } from '../../hooks/useCustomers';
 import { searchConfig } from '../../config/searchConfig';

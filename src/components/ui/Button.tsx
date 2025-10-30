@@ -1,6 +1,8 @@
 import React from 'react';
 import { cn } from '../../lib/utils';
 
+/** Reusable button component with multiple variants and sizes for consistent UI */
+
 interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
   variant?: 'default' | 'destructive' | 'outline' | 'secondary' | 'ghost' | 'link';
   size?: 'default' | 'sm' | 'lg' | 'icon';

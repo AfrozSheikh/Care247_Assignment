@@ -2,7 +2,7 @@ import React from 'react';
 // import { Customer } from '../../types';
 import type { Customer } from '../../types';
 import { Card, CardContent, CardHeader, CardTitle } from '../ui/Card';
-
+/** Displays individual customer information in card format */
 interface CustomerCardProps {
   customer: Customer;
 }

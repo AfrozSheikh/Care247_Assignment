@@ -1,4 +1,5 @@
 import React from 'react';
+/** Renders individual form fields based on configuration type (input, select, date) */
 import  type { FieldConfig } from '../../types';
 import { Input } from '../ui/Input';
 
